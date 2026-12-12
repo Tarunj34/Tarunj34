@@ -1,16 +1,15 @@
-## Hi there 👋
+# 💫 About Me:
+Hi, I'm Tarun Jangid<br><br>Aspiring DevOps Engineer | Cloud & Automation Enthusiast<br><br>I'm passionate about DevOps, Cloud Computing, Linux, and Automation**. I enjoy learning new technologies, solving infrastructure challenges, and building efficient, scalable, and reliable systems.<br><br>- 🔭 Currently exploring **DevOps and Cloud Technologies**.<br>- 🌱 Learning **AWS, Docker, Kubernetes, Jenkins, and CI/CD**.<br>- 🐧 Working with **Linux, Shell Scripting, and Git**.<br>- ☁️ Interested in Cloud Infrastructure and Automation.<br>- ⚙️ Practicing deployment, monitoring, and server management.<br>- 🎯 Goal: To become a skilled DevOps Engineer.<br>- 🤝 Open to collaboration, projects, and learning opportunities.<br><br>### 🛠️ Tech Stack & Tools<br><br>**Cloud & Infrastructure:** AWS, EC2, EBS<br><br>**Operating Systems:** Linux, Ubuntu, CentOS<br><br>**Containerization:** Docker, Kubernetes<br><br>**CI/CD:** Jenkins, GitHub Actions<br><br>**Version Control:** Git, GitHub<br><br>**Scripting:** Bash, Shell Scripting, Python<br><br>**Web Servers:** Apache, Nginx<br><br>**Infrastructure as Code:** Terraform, Ansible<br><br>### 📌 Current Focus<br>- Learning real-world DevOps practices.<br>- Building CI/CD pipelines.<br>- Automating infrastructure and deployments.<br>- Working on cloud-based projects.<br><br>### 🤝 Let's Connect!<br>Always ready to learn, build, automate, and collaborate!<br><br>**"Automate Everything. Deploy Anywhere. Keep Learning. 🚀"**
 
-<!--
-**Tarunj34/Tarunj34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 💻 Tech Stack:
+![Apache Groovy](https://img.shields.io/badge/Apache%20Groovy-4298B8.svg?style=for-the-badge&logo=Apache+Groovy&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Tarunj34&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Tarunj34&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Tarunj34&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+[![](https://komarev.com/ghpvc/?username=Tarunj34&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
